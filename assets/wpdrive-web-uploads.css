@@ -1,0 +1,31 @@
+.wpdrive-upload-box{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:12px 12px 10px;
+  margin:12px 0 14px;
+  background:#fff;
+}
+.wpdrive-upload-header{margin-bottom:10px}
+.wpdrive-upload-sub{font-size:13px;opacity:.8;margin-top:4px}
+.wpdrive-upload-drop{
+  border:2px dashed #cfcfcf;
+  border-radius:10px;
+  padding:12px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.wpdrive-upload-drop.is-dragover{border-color:#666;background:#fafafa}
+.wpdrive-upload-input{flex:1;min-width:220px}
+.wpdrive-upload-btn{padding:8px 12px;cursor:pointer}
+.wpdrive-upload-hint{font-size:13px;opacity:.75}
+.wpdrive-upload-progress{
+  margin-top:10px;
+  padding:10px;
+  border-radius:10px;
+  background:#f7f7f7;
+  white-space:pre-wrap;
+  font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size:12px;
+}
